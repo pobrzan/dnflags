@@ -21,8 +21,7 @@ export const dmflags: DMFlag[] = [
   { name: "DF_INFINITE_AMMO", value: 8192, description: "Players have infinite ammunition for all weapons." },
   { name: "DF_QUAD_DROP", value: 16384, description: "Players drop the Quad Damage power-up upon death if they were carrying it." },
   { name: "DF_FIXED_FOV", value: 32768, description: "Forces a fixed Field of View for all players." },
-  { name: "DF_NO_TEAM_SWITCH", value: 65536, description: "Players cannot switch teams during a match." },
-  { name: "DF_NO_GIB", value: 131072, description: "Disables gibbing (players exploding into pieces on death)." },
-  { name: "DF_NO_KILLMESSAGE", value: 262144, description: "Disables on-screen kill messages." },
-  { name: "DF_NO_HEADSHOTS", value: 524288, description: "Disables headshots (typically a mod feature)." },
+  { name: "DF_CTF_FORCEJOIN", value: 131072, description: "Forces players to join a team in CTF." },
+  { name: "DF_ARMOR_PROTECT", value: 262144, description: "Armor protects from splash damage." },
+  { name: "DF_CTF_NO_TECH", value: 524288, description: "Disables the CTF tech power-ups." },
 ];
